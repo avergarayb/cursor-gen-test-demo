@@ -1,0 +1,1 @@
+Revisa esta clase de test y dime qué casos no están cubiertos para aumentar la cobertura al 90%.

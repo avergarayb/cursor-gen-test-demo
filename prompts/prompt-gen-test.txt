@@ -1,0 +1,35 @@
+Actúa como un desarrollador backend senior experto en testing.
+
+Genera una clase de test unitario completa para este servicio usando:
+
+- JUnit 5
+- Mockito
+
+Objetivo:
+Alcanzar al menos 85% de cobertura de código.
+
+Requisitos obligatorios:
+
+1. Mockear todas las dependencias correctamente
+2. Usar @ExtendWith(MockitoExtension.class)
+3. Usar @Mock y @InjectMocks
+4. Cubrir TODOS los métodos públicos del servicio
+5. Para cada método, incluir:
+   - Caso exitoso (happy path)
+   - Caso de error (ej: entidad no encontrada)
+   - Casos borde (null, listas vacías, valores inválidos)
+
+6. Validar:
+   - Respuestas correctas
+   - Excepciones lanzadas (assertThrows)
+   - Interacciones con mocks (verify)
+
+7. Seguir patrón:
+   Arrange - Act - Assert
+
+8. Usar nombres descriptivos en los tests:
+   shouldX_whenY
+
+9. Evitar código innecesario o duplicado
+
+Devuelve el código completo listo para ejecutar.
